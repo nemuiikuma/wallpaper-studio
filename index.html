@@ -305,7 +305,7 @@ function phoneUI(ctx,i,x,y,w,h){
     ctx.fillText($('date').value,180,92,318);
     const size=Number($('clockSize').value), style=$('clockFont').value;
     const clockFonts={
-      barlow:{family:'"Studio Barlow", sans-serif',weight:300,scale:1.20},
+      barlow:{family:'"Studio Barlow", sans-serif',weight:300,scale:1.20,width:1.18},
       dosis:{family:'"Studio Dosis", sans-serif',weight:400,scale:1.08},
       classic:{family:'-apple-system, BlinkMacSystemFont, system-ui, sans-serif',weight:300,scale:1}
     };
@@ -314,7 +314,10 @@ function phoneUI(ctx,i,x,y,w,h){
     ctx.textBaseline='alphabetic';
     const metrics=ctx.measureText(time);
     // Align the visible top of each font rather than letting its metrics change the date gap.
-    ctx.fillText(time,180,125+(metrics.actualBoundingBoxAscent||size*.72),320);
+    const xScale=f.width||1;
+    ctx.save();ctx.translate(180,0);ctx.scale(xScale,1);
+    ctx.fillText(time,0,125+(metrics.actualBoundingBoxAscent||size*.72),320/xScale);
+    ctx.restore();
     shortcuts(ctx,H);
   }else{
     const a=58,step=84,left=25,top=86,widget=$('homeWidget').checked;
