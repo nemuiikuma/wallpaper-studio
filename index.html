@@ -1,6 +1,205 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f5f2"><title>壁纸工坊 · Wallpaper Studio</title><style>
 *{box-sizing:border-box}body{margin:0;background:#f3f3f0;color:#222522;font:16px -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}header{height:76px;border-bottom:1px solid #dddfd7;background:#fafaf8;display:flex;align-items:center;justify-content:space-between;padding:0 5vw}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:-.5px;font-size:21px}.mark{width:36px;height:36px;border-radius:11px;background:#284b3e;color:white;display:grid;place-items:center;font-size:22px}.quiet{font-size:13px;color:#737970}main{max-width:1430px;margin:auto;padding:36px 4vw 60px}.heading{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:25px}h1{font-size:32px;letter-spacing:-1.3px;margin:0 0 8px}p{margin:0;color:#70766e;line-height:1.6}.layout{display:grid;grid-template-columns:340px minmax(0,1fr);gap:24px;align-items:start}.panel,.workspace{background:#fff;border:1px solid #e0e3dc;border-radius:18px;padding:22px}.section+ .section{border-top:1px solid #eceee8;margin-top:23px;padding-top:20px}h2{font-size:17px;margin:0 0 15px}h3{font-size:15px;margin:0 0 10px}.uploads{display:grid;grid-template-columns:1fr 1fr;gap:10px}.upload{position:relative;border:1px dashed #bbc4b8;background:#f7f8f5;border-radius:10px;height:111px;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;overflow:hidden;color:#546251;font-size:14px;gap:5px}.upload strong{font-size:25px;font-weight:400}.upload img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.upload span{z-index:1}.upload.loaded span{background:#fffdf2e8;padding:3px 7px;border-radius:5px;position:absolute;bottom:5px}.upload input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer;z-index:2}.row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:13px 0 7px}.row label{font-size:14px;font-weight:600}.value{font-size:13px;color:#657169;font-variant-numeric:tabular-nums}select,input[type=text],input[type=number]{border:1px solid #dce1d7;border-radius:8px;background:#fafbf8;color:#1d2921;padding:10px;font:inherit;width:100%;min-width:0}input[type=range]{accent-color:#315a46;width:100%;margin:4px 0}button{border:1px solid #dce1d7;border-radius:9px;background:white;color:#26372d;font:inherit;font-size:14px;font-weight:600;padding:10px 13px;cursor:pointer}button:hover{background:#edf2e9}button.primary{background:#284b3e;color:white;border-color:#284b3e}button.primary:hover{background:#365f4b}.seg{display:flex;gap:4px;padding:4px;border-radius:10px;background:#eef0eb}.seg button{flex:1;border:0;background:transparent;padding:9px 5px;color:#69756b;font-size:13px}.seg button.active{background:white;color:#244d38;box-shadow:0 1px 4px #15251017}.colorrow{display:flex;gap:7px;margin-top:8px}.colorrow input[type=color]{width:42px;height:41px;padding:3px;background:white;border:1px solid #dce1d7;border-radius:7px;flex:none}.colorrow input[type=text]{flex:1}.colorrow button{padding:7px;white-space:nowrap}.inline{display:flex;gap:8px;align-items:center}.inline>*{flex:1}.check{display:flex;align-items:center;gap:8px;font-size:14px;margin:13px 0;color:#445047}.check input{accent-color:#315a46;width:17px;height:17px}.workspace{padding:22px;min-width:0}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}.toolbar h2{margin:0}.preview-bg{background:#e9ebe5;border:1px solid #e0e4db;border-radius:12px;min-height:420px;display:grid;place-items:center;padding:24px;overflow:hidden}.preview-bg canvas{max-width:100%;max-height:610px;width:auto;height:auto;object-fit:contain;box-shadow:0 8px 24px #2733221c}.output-head{display:flex;align-items:center;justify-content:space-between;margin:23px 0 12px}.output-head h2{margin:0}.exports{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.export{border:1px solid #e3e7de;border-radius:12px;padding:10px;min-width:0}.thumb{background:#e8ebe4;border-radius:7px;padding:8px;display:grid;place-items:center;height:145px}.thumb canvas{max-width:100%;max-height:100%}.export h3{margin:12px 0 6px}.export button{width:100%;font-size:13px}.sub{font-size:12px;color:#738071;line-height:1.5;margin-top:8px}.originals{display:flex;gap:8px;margin-top:10px}.originals button{flex:1;font-size:13px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#263c30;color:white;padding:12px 18px;border-radius:10px;box-shadow:0 2px 16px #0003;z-index:10;display:none}footer{margin-top:20px;text-align:center;color:#7b837a;font-size:13px}.hidden{display:none!important} @media(max-width:900px){.layout{grid-template-columns:290px minmax(0,1fr);gap:14px}.panel,.workspace{padding:15px}.preview-bg{min-height:330px;padding:14px}.exports{gap:6px}.export{padding:6px}.thumb{height:105px}}@media(max-width:680px){header{height:62px;padding:0 16px}.quiet{display:none}main{padding:24px 12px 36px}.heading{align-items:start;flex-direction:column;gap:12px}h1{font-size:28px}.layout{grid-template-columns:1fr}.preview-bg{min-height:300px}.toolbar{flex-wrap:wrap}.toolbar .seg{width:100%}.thumb{height:120px}.output-head{gap:8px}.panel{padding:18px}.workspace{padding:15px}}
+
+/*
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+*/
+@font-face{font-family:"Studio Barlow";font-style:normal;font-weight:300;font-display:swap;src:url(data:font/woff2;base64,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) format("woff2");}
+
+/*
+Copyright 2011 The Dosis Project Authors (https://github.com/googlefonts/dosis-vf)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+*/
+@font-face{font-family:"Studio Dosis";font-style:normal;font-weight:200 800;font-display:swap;src:url(data:font/woff2;base64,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) format("woff2");}
+
 /* Prompt studio */
 .top-nav{display:flex;gap:8px;align-items:center}.top-nav button{padding:9px 15px;border-color:transparent;background:transparent;color:#69756b}.top-nav button.active{background:#e5eee7;color:#284b3e;border-color:#cfdfd0}.prompt-layout{display:grid;grid-template-columns:minmax(320px,390px) minmax(0,1fr);gap:24px;align-items:start}.prompt-panel{padding:22px;border:1px solid #e0e3dc;border-radius:18px;background:white;min-width:0}.prompt-panel h2{font-size:17px;margin:0 0 14px}.prompt-panel h3{font-size:15px;margin:0 0 10px}.preset-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.preset-card{text-align:left;padding:12px 11px;background:#fafbf8;border:1px solid #e1e5dc;border-radius:11px;min-width:0;cursor:pointer}.preset-card.active{border:1.5px solid #315a46;background:#eff5ed;box-shadow:0 0 0 1px #315a4620}.preset-card strong{display:block;font-size:14px;font-weight:650;margin-bottom:8px}.preset-swatches{height:18px;border-radius:5px;overflow:hidden;display:flex;gap:2px}.preset-swatches span{flex:1}.preset-card small{display:block;font-size:12px;margin-top:8px;line-height:1.35;color:#68736a}.prompt-section{border-top:1px solid #eceee8;margin-top:20px;padding-top:20px}.prompt-field{display:block;margin:13px 0 6px;font-size:14px;font-weight:650;color:#34453b}.prompt-panel textarea{width:100%;border:1px solid #dce1d7;border-radius:10px;background:#fafbf8;color:#233128;padding:12px;font:inherit;line-height:1.6;resize:vertical;min-height:74px}.prompt-panel textarea:focus,.prompt-panel input:focus,.prompt-panel select:focus{outline:2px solid #729a7c80;outline-offset:1px}.prompt-header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.prompt-header h2{margin:0}.prompt-actions{display:flex;gap:8px;flex-wrap:wrap}.prompt-actions button{white-space:nowrap}.prompt-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 10px;color:#6e796e;font-size:13px;line-height:1.5}.prompt-editor{min-height:660px!important;height:calc(100vh - 260px);max-height:1150px;background:#fcfdfb!important;font-size:15px!important;line-height:1.85!important;padding:18px!important;tab-size:2}.prompt-note{font-size:13px;color:#657269;margin-top:10px;line-height:1.6}.prompt-status{color:#326244}.prompt-status.dirty{color:#956329}.prompt-device{display:grid;grid-template-columns:1fr 1fr;gap:9px}.prompt-device.single{grid-template-columns:1fr}.prompt-preset-label{display:flex;align-items:center;justify-content:space-between;gap:8px}.prompt-preset-label button{font-size:12px;padding:6px 9px}.prompt-heading{margin-bottom:24px;display:flex;justify-content:space-between;align-items:end}.prompt-heading h1{margin-bottom:8px}.prompt-panel .sub{font-size:13px}.prompt-desc{max-width:680px}
 @media(max-width:900px){.prompt-layout{grid-template-columns:300px minmax(0,1fr);gap:14px}.prompt-panel{padding:15px}.prompt-header{align-items:flex-start;flex-direction:column}.prompt-editor{min-height:550px!important}}
@@ -13,7 +212,7 @@
 <div class="row"><label for="device">壁纸尺寸</label></div><select id="device"><option data-type="phone" value="1080,2400" selected>手机 · 1080 × 2400</option><option data-type="tablet" value="2048,2732">平板 · 2048 × 2732</option><option data-type="computer" value="3840,2160">电脑 · 3840 × 2160</option></select>
 <div id="orientationArea" class="hidden"><div class="row"><label for="orientation">屏幕方向</label></div><div class="seg" id="orientation"><button data-v="portrait" class="active">竖屏</button><button data-v="landscape">横屏</button></div></div><p class="sub">使用三类通用壁纸尺寸，实际设备可能自动缩放或裁切。</p><div class="row"><label>裁剪调整</label></div><div class="seg" id="cropTarget"><button data-v="0" class="active">锁屏</button><button data-v="1">桌面</button></div><div class="row"><label for="zoom">缩放</label><span class="value" id="zoomV">100%</span></div><input type="range" id="zoom" min="100" max="250" value="100"><div class="row"><label for="px">水平位置</label></div><input type="range" id="px" min="0" max="100" value="50"><div class="row"><label for="py">垂直位置</label></div><input type="range" id="py" min="0" max="100" value="50"><div class="originals"><button data-original="0">下载锁屏原图</button><button data-original="1">下载桌面原图</button></div></div>
 <div class="section"><h2>展示画布</h2><div class="row"><label for="ratio">封面比例</label></div><select id="ratio"><option value="3,4">3:4 · 竖版图文</option><option value="1,1">1:1 · 方形</option><option value="4,5">4:5 · 社交媒体</option><option value="9,16">9:16 · 全屏</option><option value="16,9">16:9 · 横版</option></select><div class="row"><label>背景样式</label></div><div class="seg" id="bgMode"><button data-v="solid" class="active">纯色</button><button data-v="blur">壁纸虚化</button><button data-v="gradient">渐变</button></div><div class="colorrow"><input type="color" id="color" value="#c8cfc0" aria-label="背景颜色"><input type="text" id="hex" value="#C8CFC0" aria-label="十六进制背景颜色"><button id="extract">提取</button></div><div class="row" id="blurRow"><label for="blur">虚化强度</label><span id="blurV" class="value">28</span></div><input type="range" id="blur" min="5" max="70" value="28"><div class="row"><label for="size">样机大小</label><span class="value" id="sizeV">78%</span></div><input type="range" id="size" min="40" max="91" value="78"><div class="row"><label for="gap">双屏间距</label><span class="value" id="gapV">5%</span></div><input type="range" id="gap" min="1" max="12" value="5"><label class="check"><input type="checkbox" id="shadow" checked>柔和投影</label></div>
-<div class="section"><h2>样机界面</h2><div class="row"><label for="time">锁屏时间</label><label for="date">日期</label></div><div class="inline"><input type="text" id="time" maxlength="8" value="13:14"><input type="text" id="date" maxlength="30" value="12月27日 周日"></div><div id="phoneUIOptions"><div class="row"><label for="clockSize">锁屏时间大小</label><span id="clockSizeV" class="value">105</span></div><input type="range" id="clockSize" min="55" max="130" value="105" step="1"><label class="check"><input id="homeWidget" type="checkbox" checked>显示桌面小组件</label></div><div class="row"><label for="clockColor">文字颜色</label><input type="color" id="clockColor" value="#ffffff" aria-label="时钟颜色"></div><label class="check"><input id="showUI" type="checkbox" checked>显示锁屏和桌面模拟界面</label><div class="row"><label for="watermark">水印（可选）</label></div><input type="text" id="watermark" maxlength="80" placeholder="你的账号名称"></div></aside>
+<div class="section"><h2>样机界面</h2><div class="row"><label for="time">锁屏时间</label><label for="date">日期</label></div><div class="inline"><input type="text" id="time" maxlength="8" value="13:14"><input type="text" id="date" maxlength="30" value="12月27日 周日"></div><div id="phoneUIOptions"><div class="row"><label for="clockFont">锁屏时间字体</label></div><select id="clockFont"><option value="barlow" selected>修长轻盈 · Barlow Condensed</option><option value="dosis">圆润柔和 · Dosis</option><option value="classic">经典简约 · 系统字体</option></select><div class="row"><label for="clockSize">锁屏时间大小</label><span id="clockSizeV" class="value">105</span></div><input type="range" id="clockSize" min="55" max="130" value="105" step="1"><label class="check"><input id="homeWidget" type="checkbox" checked>显示桌面小组件</label></div><div class="row"><label for="clockColor">文字颜色</label><input type="color" id="clockColor" value="#ffffff" aria-label="时钟颜色"></div><label class="check"><input id="showUI" type="checkbox" checked>显示锁屏和桌面模拟界面</label><div class="row"><label for="watermark">水印（可选）</label></div><input type="text" id="watermark" maxlength="80" placeholder="你的账号名称"></div></aside>
 <section class="workspace"><div class="toolbar"><h2>实时预览</h2><div class="seg" id="layoutMode"><button data-v="pair" class="active">双屏</button><button data-v="lock">锁屏</button><button data-v="home">桌面</button></div></div><div class="preview-bg"><canvas id="preview" aria-label="样机实时预览"></canvas></div><div class="output-head"><h2>导出展示图</h2><button id="zip" class="primary">下载全部 ZIP</button></div><div class="exports"><div class="export"><div class="thumb"><canvas id="thumbPair"></canvas></div><h3>双屏封面</h3><button data-export="pair">下载 JPG</button></div><div class="export"><div class="thumb"><canvas id="thumbLock"></canvas></div><h3>锁屏样机</h3><button data-export="lock">下载 JPG</button></div><div class="export"><div class="thumb"><canvas id="thumbHome"></canvas></div><h3>桌面样机</h3><button data-export="home">下载 JPG</button></div></div><div class="sub" id="dims"></div></section></div><footer>本地裁剪与合成 · 不上传图片 · 不需要安装软件</footer></main>
 <main id="promptPage" class="hidden" aria-labelledby="promptTitle">
 <div class="prompt-heading"><div><h1 id="promptTitle">AI 壁纸提示词</h1><p class="prompt-desc">选择视觉风格，填写想画的内容，生成可直接复制到 AI 绘图工具的提示词。</p></div></div>
@@ -104,10 +303,18 @@ function phoneUI(ctx,i,x,y,w,h){
     ctx.textAlign='center';ctx.textBaseline='middle';
     ctx.font='500 17px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
     ctx.fillText($('date').value,180,92,318);
-    const size=Number($('clockSize').value);
-    ctx.font='300 '+size+'px -apple-system, BlinkMacSystemFont, system-ui, sans-serif';
-    // Keep the top of the clock below the date at every slider setting.
-    ctx.fillText($('time').value,180,125+size*.52,320);
+    const size=Number($('clockSize').value), style=$('clockFont').value;
+    const clockFonts={
+      barlow:{family:'"Studio Barlow", sans-serif',weight:300,scale:1.20},
+      dosis:{family:'"Studio Dosis", sans-serif',weight:400,scale:1.08},
+      classic:{family:'-apple-system, BlinkMacSystemFont, system-ui, sans-serif',weight:300,scale:1}
+    };
+    const f=clockFonts[style]||clockFonts.barlow, time=$('time').value;
+    ctx.font=f.weight+' '+size*f.scale+'px '+f.family;
+    ctx.textBaseline='alphabetic';
+    const metrics=ctx.measureText(time);
+    // Align the visible top of each font rather than letting its metrics change the date gap.
+    ctx.fillText(time,180,125+(metrics.actualBoundingBoxAscent||size*.72),320);
     shortcuts(ctx,H);
   }else{
     const a=58,step=84,left=25,top=86,widget=$('homeWidget').checked;
@@ -137,12 +344,12 @@ function extract(){let c=cvs(50,50),x=c.getContext('2d');cropImage(x,source(0),0
 function syncCrop(){let c=state.crop[state.target];$('zoom').value=c.zoom;$('px').value=c.x;$('py').value=c.y}
 function seg(id,cb){$(id).querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{$(id).querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));cb(b.dataset.v);update()}))}
 seg('orientation',v=>state.orientation=v);seg('layoutMode',v=>state.mode=v);seg('bgMode',v=>state.bg=v);seg('cropTarget',v=>{state.target=Number(v);syncCrop()});for(let [id,k] of [['zoom','zoom'],['px','x'],['py','y']])$(id).addEventListener('input',()=>{state.crop[state.target][k]=Number($(id).value);update()});
-for(let id of ['device','ratio','blur','size','gap','shadow','showUI','time','date','clockSize','homeWidget','clockColor','watermark'])$(id).addEventListener('input',update);
+for(let id of ['device','ratio','blur','size','gap','shadow','showUI','time','date','clockFont','clockSize','homeWidget','clockColor','watermark'])$(id).addEventListener('input',update);
 $('device').addEventListener('change',update);$('same').addEventListener('change',()=>{refreshUploads();update()});$('color').addEventListener('input',()=>{$('hex').value=$('color').value.toUpperCase();update()});$('hex').addEventListener('input',()=>{let s=$('hex').value.trim();if(/^#[0-9a-f]{6}$/i.test(s)){$('color').value=s;update()}});$('extract').onclick=extract;$('demo').onclick=()=>{state.images=[demoImage,demoImage];state.crop=[{zoom:100,x:50,y:50},{zoom:100,x:50,y:50}];$('same').checked=true;syncCrop();refreshUploads();extract();toast('已恢复示例壁纸')};
 function blob(c,type='image/jpeg'){return new Promise((resolve,reject)=>c.toBlob(b=>b?resolve(b):reject(Error('无法导出图片')),type,.95))}
 function save(b,name){let u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)}
 const names={pair:'双屏封面.jpg',lock:'锁屏样机.jpg',home:'桌面样机.jpg'};
-async function output(mode){let c=cvs(1,1);render(c,mode,2400);return blob(c)}
+async function output(mode){await clockFontsReady;let c=cvs(1,1);render(c,mode,2400);return blob(c)}
 async function original(i){let [w,h]=dimensions(),c=cvs(w,h);clippedCrop(c.getContext('2d'),i,0,0,w,h);return blob(c,'image/png')}
 document.querySelectorAll('[data-export]').forEach(b=>b.onclick=async()=>{try{save(await output(b.dataset.export),names[b.dataset.export]);toast('已生成展示图')}catch(e){toast(e.message)}});
 document.querySelectorAll('[data-original]').forEach(b=>b.onclick=async()=>{try{let i=Number(b.dataset.original);save(await original(i),i?'桌面壁纸.png':'锁屏壁纸.png');toast('已生成裁剪壁纸')}catch(e){toast(e.message)}});
@@ -150,6 +357,8 @@ const crcTable=Array.from({length:256},(_,n)=>{let c=n;for(let j=0;j<8;j++)c=c&1
 function crc32(a){let c=0xffffffff;for(let b of a)c=crcTable[(c^b)&255]^(c>>>8);return(c^0xffffffff)>>>0}
 async function zip(files){let parts=[],central=[],offset=0,bytes=0;const enc=new TextEncoder;for(let [name,b] of files){let n=enc.encode(name),data=new Uint8Array(await b.arrayBuffer()),crc=crc32(data);let l=new Uint8Array(30+n.length),v=new DataView(l.buffer);v.setUint32(0,0x04034b50,true);v.setUint16(4,20,true);v.setUint16(6,0x800,true);v.setUint32(14,crc,true);v.setUint32(18,data.length,true);v.setUint32(22,data.length,true);v.setUint16(26,n.length,true);l.set(n,30);parts.push(l,data);let h=new Uint8Array(46+n.length),d=new DataView(h.buffer);d.setUint32(0,0x02014b50,true);d.setUint16(4,20,true);d.setUint16(6,20,true);d.setUint16(8,0x800,true);d.setUint32(16,crc,true);d.setUint32(20,data.length,true);d.setUint32(24,data.length,true);d.setUint16(28,n.length,true);d.setUint32(42,offset,true);h.set(n,46);central.push(h);bytes+=h.length;offset+=l.length+data.length}let end=new Uint8Array(22),e=new DataView(end.buffer);e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,bytes,true);e.setUint32(16,offset,true);return new Blob([...parts,...central,end],{type:'application/zip'})}
 $('zip').onclick=async()=>{let b=$('zip');b.disabled=true;b.textContent='生成中…';try{let files=[];for(let m of ['pair','lock','home'])files.push([names[m],await output(m)]);files.push(['锁屏壁纸.png',await original(0)],['桌面壁纸.png',await original(1)]);save(await zip(files),'壁纸工坊.zip');toast('已生成 5 张图片')}catch(e){toast(e.message)}finally{b.disabled=false;b.textContent='下载全部 ZIP'}};
+const clockFontsReady=document.fonts?Promise.allSettled([document.fonts.load('300 126px "Studio Barlow"','0123456789:'),document.fonts.load('400 115px "Studio Dosis"','0123456789:')]):Promise.resolve();
+clockFontsReady.then(update);
 refreshUploads();update();
 (function(){
   const el=id=>document.getElementById(id);
