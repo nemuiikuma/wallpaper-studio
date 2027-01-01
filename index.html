@@ -103,14 +103,14 @@ function phoneUI(ctx,i,x,y,w,h){
   if(i===0){
     ctx.textAlign='center';ctx.textBaseline='middle';
     ctx.font='500 17px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
-    ctx.fillText($('date').value,180,69,318);
+    ctx.fillText($('date').value,180,92,318);
     const size=Number($('clockSize').value);
     ctx.font='300 '+size+'px -apple-system, BlinkMacSystemFont, system-ui, sans-serif';
     // Keep the top of the clock below the date at every slider setting.
-    ctx.fillText($('time').value,180,91+size*.52,320);
+    ctx.fillText($('time').value,180,125+size*.52,320);
     shortcuts(ctx,H);
   }else{
-    const a=58,step=84,left=25,top=62,widget=$('homeWidget').checked;
+    const a=58,step=84,left=25,top=86,widget=$('homeWidget').checked;
     ctx.fillStyle='rgba(255,255,255,.32)';
     if(widget){round(ctx,left,top,a+step,a+step,20);ctx.fill()}
     for(let j=0;j<12;j++){
