@@ -13,7 +13,7 @@
 <div class="row"><label for="device">壁纸尺寸</label></div><select id="device"><option data-type="phone" value="1080,2400" selected>手机 · 1080 × 2400</option><option data-type="tablet" value="2048,2732">平板 · 2048 × 2732</option><option data-type="computer" value="3840,2160">电脑 · 3840 × 2160</option></select>
 <div id="orientationArea" class="hidden"><div class="row"><label for="orientation">屏幕方向</label></div><div class="seg" id="orientation"><button data-v="portrait" class="active">竖屏</button><button data-v="landscape">横屏</button></div></div><p class="sub">使用三类通用壁纸尺寸，实际设备可能自动缩放或裁切。</p><div class="row"><label>裁剪调整</label></div><div class="seg" id="cropTarget"><button data-v="0" class="active">锁屏</button><button data-v="1">桌面</button></div><div class="row"><label for="zoom">缩放</label><span class="value" id="zoomV">100%</span></div><input type="range" id="zoom" min="100" max="250" value="100"><div class="row"><label for="px">水平位置</label></div><input type="range" id="px" min="0" max="100" value="50"><div class="row"><label for="py">垂直位置</label></div><input type="range" id="py" min="0" max="100" value="50"><div class="originals"><button data-original="0">下载锁屏原图</button><button data-original="1">下载桌面原图</button></div></div>
 <div class="section"><h2>展示画布</h2><div class="row"><label for="ratio">封面比例</label></div><select id="ratio"><option value="3,4">3:4 · 竖版图文</option><option value="1,1">1:1 · 方形</option><option value="4,5">4:5 · 社交媒体</option><option value="9,16">9:16 · 全屏</option><option value="16,9">16:9 · 横版</option></select><div class="row"><label>背景样式</label></div><div class="seg" id="bgMode"><button data-v="solid" class="active">纯色</button><button data-v="blur">壁纸虚化</button><button data-v="gradient">渐变</button></div><div class="colorrow"><input type="color" id="color" value="#c8cfc0" aria-label="背景颜色"><input type="text" id="hex" value="#C8CFC0" aria-label="十六进制背景颜色"><button id="extract">提取</button></div><div class="row" id="blurRow"><label for="blur">虚化强度</label><span id="blurV" class="value">28</span></div><input type="range" id="blur" min="5" max="70" value="28"><div class="row"><label for="size">样机大小</label><span class="value" id="sizeV">78%</span></div><input type="range" id="size" min="40" max="91" value="78"><div class="row"><label for="gap">双屏间距</label><span class="value" id="gapV">5%</span></div><input type="range" id="gap" min="1" max="12" value="5"><label class="check"><input type="checkbox" id="shadow" checked>柔和投影</label></div>
-<div class="section"><h2>样机界面</h2><div class="row"><label for="time">锁屏时间</label><label for="date">日期</label></div><div class="inline"><input type="text" id="time" maxlength="8" value="13:14"><input type="text" id="date" maxlength="30" value="12月27日 周日"></div><div class="row"><label for="clockColor">文字颜色</label><input type="color" id="clockColor" value="#ffffff" aria-label="时钟颜色"></div><label class="check"><input id="showUI" type="checkbox" checked>显示锁屏和桌面模拟界面</label><div class="row"><label for="watermark">水印（可选）</label></div><input type="text" id="watermark" maxlength="80" placeholder="你的账号名称"></div></aside>
+<div class="section"><h2>样机界面</h2><div class="row"><label for="time">锁屏时间</label><label for="date">日期</label></div><div class="inline"><input type="text" id="time" maxlength="8" value="13:14"><input type="text" id="date" maxlength="30" value="12月27日 周日"></div><div id="phoneUIOptions"><div class="row"><label for="clockSize">锁屏时间大小</label><span id="clockSizeV" class="value">105</span></div><input type="range" id="clockSize" min="55" max="130" value="105" step="1"><label class="check"><input id="homeWidget" type="checkbox" checked>显示桌面小组件</label></div><div class="row"><label for="clockColor">文字颜色</label><input type="color" id="clockColor" value="#ffffff" aria-label="时钟颜色"></div><label class="check"><input id="showUI" type="checkbox" checked>显示锁屏和桌面模拟界面</label><div class="row"><label for="watermark">水印（可选）</label></div><input type="text" id="watermark" maxlength="80" placeholder="你的账号名称"></div></aside>
 <section class="workspace"><div class="toolbar"><h2>实时预览</h2><div class="seg" id="layoutMode"><button data-v="pair" class="active">双屏</button><button data-v="lock">锁屏</button><button data-v="home">桌面</button></div></div><div class="preview-bg"><canvas id="preview" aria-label="样机实时预览"></canvas></div><div class="output-head"><h2>导出展示图</h2><button id="zip" class="primary">下载全部 ZIP</button></div><div class="exports"><div class="export"><div class="thumb"><canvas id="thumbPair"></canvas></div><h3>双屏封面</h3><button data-export="pair">下载 JPG</button></div><div class="export"><div class="thumb"><canvas id="thumbLock"></canvas></div><h3>锁屏样机</h3><button data-export="lock">下载 JPG</button></div><div class="export"><div class="thumb"><canvas id="thumbHome"></canvas></div><h3>桌面样机</h3><button data-export="home">下载 JPG</button></div></div><div class="sub" id="dims"></div></section></div><footer>本地裁剪与合成 · 不上传图片 · 不需要安装软件</footer></main>
 <main id="promptPage" class="hidden" aria-labelledby="promptTitle">
 <div class="prompt-heading"><div><h1 id="promptTitle">AI 壁纸提示词</h1><p class="prompt-desc">选择视觉风格，填写想画的内容，生成可直接复制到 AI 绘图工具的提示词。</p></div></div>
@@ -58,11 +58,77 @@ function source(i){return i===1&&$('same').checked?state.images[0]:state.images[
 function cropImage(ctx,img,x,y,w,h,c={zoom:100,x:50,y:50}){let iw=img.naturalWidth||img.width,ih=img.naturalHeight||img.height;let scale=Math.max(w/iw,h/ih)*c.zoom/100;let dw=iw*scale,dh=ih*scale;ctx.drawImage(img,x+(w-dw)*c.x/100,y+(h-dh)*c.y/100,dw,dh)}
 function clippedCrop(ctx,i,x,y,w,h){ctx.save();ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();cropImage(ctx,source(i),x,y,w,h,state.crop[i]);ctx.restore()}
 function round(ctx,x,y,w,h,r){ctx.beginPath();ctx.roundRect(x,y,w,h,Math.min(r,w/2,h/2))}
-function ui(ctx,i,x,y,w,h){if(!$('showUI').checked)return;let kind=deviceKind();if(kind!=='phone'){ctx.save();ctx.translate(x,y);let unit=Math.min(w,h);ctx.fillStyle=$('clockColor').value;ctx.textAlign='center';if(i===0){ctx.font='500 '+unit*.045+'px sans-serif';ctx.fillText($('date').value,w/2,h*.15,w*.85);ctx.font='600 '+unit*.14+'px sans-serif';ctx.fillText($('time').value,w/2,h*.30,w*.9)}else if(kind==='tablet'){let cols=w>h?6:4,space=w/(cols+1),a=Math.min(space*.57,h*.105);ctx.fillStyle='#ffffff40';for(let j=0;j<cols*2;j++){round(ctx,space*(j%cols+1)-a/2,h*.09+Math.floor(j/cols)*(a+unit*.04),a,a,a*.22);ctx.fill()}let dockW=Math.min(w*.68,unit*.83),dockH=unit*.105;round(ctx,(w-dockW)/2,h-dockH-unit*.025,dockW,dockH,dockH*.28);ctx.fill();ctx.fillStyle='#ffffff66';for(let k=0;k<5;k++){let d=dockH*.72;round(ctx,(w-dockW)/2+dockW*(k+.5)/5-d/2,h-dockH-unit*.025+(dockH-d)/2,d,d,d*.20);ctx.fill()}}else{let bar=unit*.047;ctx.fillStyle='#1a2425a0';ctx.fillRect(0,h-bar,w,bar);ctx.fillStyle='#ffffff70';for(let j=0;j<6;j++){let a=bar*.48;round(ctx,w/2+(j-3)*bar*.82,h-bar+(bar-a)/2,a,a,a*.18);ctx.fill()}ctx.fillStyle=$('clockColor').value;ctx.font='500 '+bar*.38+'px sans-serif';ctx.textAlign='right';ctx.fillText($('time').value,w-bar*.32,h-bar*.32)}ctx.restore();return}ctx.save();ctx.translate(x,y);const s=w/360;ctx.scale(s,s);const H=h/s;ctx.fillStyle=$('clockColor').value;ctx.textAlign='center';if(i===0){ctx.font='600 17px -apple-system, sans-serif';ctx.fillText($('date').value,180,H*.115);ctx.font='600 64px -apple-system, sans-serif';ctx.fillText($('time').value,180,H*.207);for(let xx of [42,318]){ctx.fillStyle='#00000033';ctx.beginPath();ctx.arc(xx,H-55,21,0,7);ctx.fill();ctx.strokeStyle=$('clockColor').value;ctx.lineWidth=2;ctx.strokeRect(xx-6,H-60,12,10)}}else{ctx.textAlign='left';ctx.font='600 12px sans-serif';ctx.fillText($('time').value,16,25);ctx.textAlign='right';ctx.fillText('●  ▰',344,25);let cols=4;for(let j=0;j<12;j++){ctx.fillStyle='rgba(255,255,255,.32)';round(ctx,22+j%cols*84,53+Math.floor(j/cols)*84,57,57,13);ctx.fill()}ctx.fillStyle='rgba(245,245,245,.22)';round(ctx,13,H-94,334,72,25);ctx.fill();for(let j=0;j<4;j++){ctx.fillStyle='rgba(255,255,255,.40)';round(ctx,29+j*84,H-86,53,53,12);ctx.fill()}}ctx.fillStyle=$('clockColor').value;round(ctx,125,H-13,110,4,2);ctx.fill();ctx.restore()}
+function ui(ctx,i,x,y,w,h){if(!$('showUI').checked)return;let kind=deviceKind();if(kind!=='phone'){ctx.save();ctx.translate(x,y);let unit=Math.min(w,h);ctx.fillStyle=$('clockColor').value;ctx.textAlign='center';if(i===0){ctx.font='500 '+unit*.045+'px sans-serif';ctx.fillText($('date').value,w/2,h*.15,w*.85);ctx.font='600 '+unit*.14+'px sans-serif';ctx.fillText($('time').value,w/2,h*.30,w*.9)}else if(kind==='tablet'){let cols=w>h?6:4,space=w/(cols+1),a=Math.min(space*.57,h*.105);ctx.fillStyle='#ffffff40';for(let j=0;j<cols*2;j++){round(ctx,space*(j%cols+1)-a/2,h*.09+Math.floor(j/cols)*(a+unit*.04),a,a,a*.22);ctx.fill()}let dockW=Math.min(w*.68,unit*.83),dockH=unit*.105;round(ctx,(w-dockW)/2,h-dockH-unit*.025,dockW,dockH,dockH*.28);ctx.fill();ctx.fillStyle='#ffffff66';for(let k=0;k<5;k++){let d=dockH*.72;round(ctx,(w-dockW)/2+dockW*(k+.5)/5-d/2,h-dockH-unit*.025+(dockH-d)/2,d,d,d*.20);ctx.fill()}}else{let bar=unit*.047;ctx.fillStyle='#1a2425a0';ctx.fillRect(0,h-bar,w,bar);ctx.fillStyle='#ffffff70';for(let j=0;j<6;j++){let a=bar*.48;round(ctx,w/2+(j-3)*bar*.82,h-bar+(bar-a)/2,a,a,a*.18);ctx.fill()}ctx.fillStyle=$('clockColor').value;ctx.font='500 '+bar*.38+'px sans-serif';ctx.textAlign='right';ctx.fillText($('time').value,w-bar*.32,h-bar*.32)}ctx.restore();return}phoneUI(ctx,i,x,y,w,h)}
+// All phone interface elements share the same canvas renderer for previews and exports.
+function cellular(ctx,x,y){
+  for(let j=0;j<4;j++){let height=3+j*2.8;round(ctx,x+j*3.6,y-height,2.5,height,.9);ctx.fill()}
+}
+function wifi(ctx,x,y){
+  ctx.save();ctx.strokeStyle=ctx.fillStyle;ctx.lineWidth=1.55;ctx.lineCap='round';
+  for(let r of [8,5.3,2.5]){ctx.beginPath();ctx.arc(x,y,r,Math.PI*1.23,Math.PI*1.77);ctx.stroke()}
+  ctx.beginPath();ctx.arc(x,y,1.05,0,Math.PI*2);ctx.fill();ctx.restore()
+}
+function battery(ctx,x,y){
+  ctx.save();ctx.strokeStyle=ctx.fillStyle;ctx.lineWidth=1;
+  round(ctx,x,y,19,9,2.4);ctx.stroke();
+  round(ctx,x+20,y+2.7,1.6,3.6,.7);ctx.fill();
+  round(ctx,x+1.8,y+1.8,12.8,5.4,1.1);ctx.fill();ctx.restore()
+}
+function statusBar(ctx,i){
+  ctx.save();ctx.fillStyle=$('clockColor').value;ctx.font='500 12px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
+  ctx.textBaseline='middle';ctx.textAlign='left';
+  if(i===0){const carrier='中国联通';ctx.fillText(carrier,19,22);cellular(ctx,19+ctx.measureText(carrier).width+7,27)}
+  else{ctx.fillText($('time').value,19,22,100);cellular(ctx,273,27)}
+  wifi(ctx,306,27);battery(ctx,321,17.5);ctx.restore()
+}
+function shortcuts(ctx,H){
+  const color=$('clockColor').value;
+  for(let x of [43,317]){
+    ctx.fillStyle='rgba(32,32,32,.24)';ctx.beginPath();ctx.arc(x,H-54,19,0,Math.PI*2);ctx.fill();
+    ctx.fillStyle=color;ctx.strokeStyle=color;ctx.lineWidth=1.5;
+    if(x===43){
+      round(ctx,x-5,H-65,10,4,1.2);ctx.fill();
+      round(ctx,x-3.5,H-60,7,14,1.8);ctx.fill();
+      ctx.fillStyle='rgba(32,32,32,.35)';ctx.beginPath();ctx.arc(x,H-55,1.5,0,Math.PI*2);ctx.fill();
+    }else{
+      round(ctx,x-9,H-61,18,13,2.6);ctx.fill();
+      round(ctx,x-4,H-64,8,4,1.3);ctx.fill();
+      ctx.fillStyle='rgba(32,32,32,.55)';ctx.beginPath();ctx.arc(x,H-54.5,4,0,Math.PI*2);ctx.fill();
+    }
+  }
+}
+function phoneUI(ctx,i,x,y,w,h){
+  ctx.save();ctx.translate(x,y);const scale=w/360;ctx.scale(scale,scale);const H=h/scale;
+  const color=$('clockColor').value;ctx.fillStyle=color;statusBar(ctx,i);
+  if(i===0){
+    ctx.textAlign='center';ctx.textBaseline='middle';
+    ctx.font='500 17px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
+    ctx.fillText($('date').value,180,69,318);
+    const size=Number($('clockSize').value);
+    ctx.font='300 '+size+'px -apple-system, BlinkMacSystemFont, system-ui, sans-serif';
+    // Keep the top of the clock below the date at every slider setting.
+    ctx.fillText($('time').value,180,91+size*.52,320);
+    shortcuts(ctx,H);
+  }else{
+    const a=58,step=84,left=25,top=62,widget=$('homeWidget').checked;
+    ctx.fillStyle='rgba(255,255,255,.32)';
+    if(widget){round(ctx,left,top,a+step,a+step,20);ctx.fill()}
+    for(let j=0;j<12;j++){
+      let col=j%4,row=Math.floor(j/4);
+      if(widget&&col<2&&row<2)continue;
+      round(ctx,left+col*step,top+row*step,a,a,13);ctx.fill();
+    }
+    ctx.fillStyle='rgba(245,245,245,.24)';
+    round(ctx,13,H-94,334,72,25);ctx.fill();
+    ctx.fillStyle='rgba(255,255,255,.42)';
+    for(let j=0;j<4;j++){round(ctx,28+j*84,H-85,53,53,12);ctx.fill()}
+  }
+  ctx.fillStyle=color;round(ctx,125,H-13,110,4,2);ctx.fill();ctx.restore()
+}
 function drawPhone(ctx,i,x,y,w,h){let kind=deviceKind(),r=Math.min(w,h)*(kind==='phone'?.095:kind==='tablet'?.048:.025);ctx.save();if($('shadow').checked){ctx.shadowColor='#00000042';ctx.shadowBlur=w*.08;ctx.shadowOffsetY=w*.035}ctx.fillStyle='#000';round(ctx,x,y,w,h,r);ctx.fill();ctx.restore();ctx.save();round(ctx,x,y,w,h,r);ctx.clip();clippedCrop(ctx,i,x,y,w,h);ui(ctx,i,x,y,w,h);ctx.restore();ctx.strokeStyle='#ffffff60';ctx.lineWidth=Math.max(1,w*.002);round(ctx,x,y,w,h,r);ctx.stroke()}
 function render(canvas,mode,n){let [W,H]=outSize(n);canvas.width=W;canvas.height=H;let ctx=canvas.getContext('2d'),color=$('color').value;ctx.fillStyle=color;ctx.fillRect(0,0,W,H);if(state.bg==='blur'){let pad=Math.max(W,H)*.25;ctx.save();ctx.filter='blur('+Math.round(Number($('blur').value)*n/800)+'px)';cropImage(ctx,source(0),-pad,-pad,W+pad*2,H+pad*2);ctx.restore();ctx.fillStyle='#00000013';ctx.fillRect(0,0,W,H)}else if(state.bg==='gradient'){let g=ctx.createLinearGradient(0,0,W,H);g.addColorStop(0,color);g.addColorStop(1,'#202e27');ctx.fillStyle=g;ctx.fillRect(0,0,W,H)}
 let [dw,dh]=dimensions(),ar=dw/dh,count=mode==='pair'?2:1,stack=count===2&&ar>1&&W/H<1.2,gap=(stack?H:W)*Number($('gap').value)/100,scale=Number($('size').value)/100;let ph=stack?Math.min((H*scale-gap)/2,W*.88/ar):Math.min(H*scale,(W*.92-(count-1)*gap)/(ar*count)),pw=ph*ar;let start=stack?(W-pw)/2:(W-(pw*count+gap*(count-1)))/2,y=stack?(H-(ph*count+gap*(count-1)))/2:(H-ph)/2;for(let j=0;j<count;j++)drawPhone(ctx,mode==='pair'?j:mode==='home'?1:0,start+(stack?0:j*(pw+gap)),y+(stack?j*(ph+gap):0),pw,ph);let wm=$('watermark').value.trim();if(wm){ctx.fillStyle='#ffffffdc';ctx.font='500 '+Math.max(12,W*.024)+'px sans-serif';ctx.textAlign='center';ctx.shadowColor='#0009';ctx.shadowBlur=3;ctx.fillText(wm,W/2,H-H*.035,W*.9);ctx.shadowBlur=0}}
-let frame=0;function update(){cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{let c=state.crop[state.target];$('zoomV').textContent=c.zoom+'%';$('sizeV').textContent=$('size').value+'%';$('gapV').textContent=$('gap').value+'%';$('blurV').textContent=$('blur').value;render($('preview'),state.mode,1000);render($('thumbPair'),'pair',260);render($('thumbLock'),'lock',260);render($('thumbHome'),'home',260);$('dims').textContent='展示图 '+outSize(2400).join(' × ')+' px · 壁纸 '+dimensions().join(' × ')+' px · 高清导出';$('orientationArea').classList.toggle('hidden',deviceKind()!=='tablet');$('blurRow').classList.toggle('hidden',state.bg!=='blur');$('blur').classList.toggle('hidden',state.bg!=='blur')})}
+let frame=0;function update(){cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{let c=state.crop[state.target];$('zoomV').textContent=c.zoom+'%';$('sizeV').textContent=$('size').value+'%';$('gapV').textContent=$('gap').value+'%';$('blurV').textContent=$('blur').value;$('clockSizeV').textContent=$('clockSize').value;$('phoneUIOptions').classList.toggle('hidden',deviceKind()!=='phone');render($('preview'),state.mode,1000);render($('thumbPair'),'pair',260);render($('thumbLock'),'lock',260);render($('thumbHome'),'home',260);$('dims').textContent='展示图 '+outSize(2400).join(' × ')+' px · 壁纸 '+dimensions().join(' × ')+' px · 高清导出';$('orientationArea').classList.toggle('hidden',deviceKind()!=='tablet');$('blurRow').classList.toggle('hidden',state.bg!=='blur');$('blur').classList.toggle('hidden',state.bg!=='blur')})}
 function toast(t){$('toast').textContent=t;$('toast').style.display='block';clearTimeout(window.toastT);window.toastT=setTimeout(()=>$('toast').style.display='none',2400)}
 async function loadFile(file,i){if(!file)return;try{let im=new Image(),url=URL.createObjectURL(file);try{im.src=url;await im.decode()}catch(e){URL.revokeObjectURL(url);throw e}let old=state.images[i];if(old&&old!==demoImage&&old.src)URL.revokeObjectURL(old.src);state.images[i]=im;state.crop[i]={zoom:100,x:50,y:50};if(i===1)$('same').checked=false;else if($('same').checked)state.crop[1]={zoom:100,x:50,y:50};syncCrop();refreshUploads();extract();update()}catch(e){toast('无法读取该图片，请尝试 JPG、PNG 或 WebP。')}}
 function refreshUploads(){for(let i=0;i<2;i++){let el=$('drop'+i),im=el.querySelector('img');if(!im){im=document.createElement('img');el.prepend(im)}let src=source(i);im.src=src===demoImage?demoImage.toDataURL():src.src;el.classList.add('loaded');el.querySelector('span').textContent=i===0?'更换锁屏':$('same').checked?'与锁屏相同':'更换桌面'}}
@@ -71,7 +137,7 @@ function extract(){let c=cvs(50,50),x=c.getContext('2d');cropImage(x,source(0),0
 function syncCrop(){let c=state.crop[state.target];$('zoom').value=c.zoom;$('px').value=c.x;$('py').value=c.y}
 function seg(id,cb){$(id).querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{$(id).querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));cb(b.dataset.v);update()}))}
 seg('orientation',v=>state.orientation=v);seg('layoutMode',v=>state.mode=v);seg('bgMode',v=>state.bg=v);seg('cropTarget',v=>{state.target=Number(v);syncCrop()});for(let [id,k] of [['zoom','zoom'],['px','x'],['py','y']])$(id).addEventListener('input',()=>{state.crop[state.target][k]=Number($(id).value);update()});
-for(let id of ['device','ratio','blur','size','gap','shadow','showUI','time','date','clockColor','watermark'])$(id).addEventListener('input',update);
+for(let id of ['device','ratio','blur','size','gap','shadow','showUI','time','date','clockSize','homeWidget','clockColor','watermark'])$(id).addEventListener('input',update);
 $('device').addEventListener('change',update);$('same').addEventListener('change',()=>{refreshUploads();update()});$('color').addEventListener('input',()=>{$('hex').value=$('color').value.toUpperCase();update()});$('hex').addEventListener('input',()=>{let s=$('hex').value.trim();if(/^#[0-9a-f]{6}$/i.test(s)){$('color').value=s;update()}});$('extract').onclick=extract;$('demo').onclick=()=>{state.images=[demoImage,demoImage];state.crop=[{zoom:100,x:50,y:50},{zoom:100,x:50,y:50}];$('same').checked=true;syncCrop();refreshUploads();extract();toast('已恢复示例壁纸')};
 function blob(c,type='image/jpeg'){return new Promise((resolve,reject)=>c.toBlob(b=>b?resolve(b):reject(Error('无法导出图片')),type,.95))}
 function save(b,name){let u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)}
