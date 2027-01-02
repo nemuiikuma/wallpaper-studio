@@ -212,7 +212,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div class="row"><label for="device">壁纸尺寸</label></div><select id="device"><option data-type="phone" value="1080,2400" selected>手机 · 1080 × 2400</option><option data-type="tablet" value="2048,2732">平板 · 2048 × 2732</option><option data-type="computer" value="3840,2160">电脑 · 3840 × 2160</option></select>
 <div id="orientationArea" class="hidden"><div class="row"><label for="orientation">屏幕方向</label></div><div class="seg" id="orientation"><button data-v="portrait" class="active">竖屏</button><button data-v="landscape">横屏</button></div></div><p class="sub">使用三类通用壁纸尺寸，实际设备可能自动缩放或裁切。</p><div class="row"><label>裁剪调整</label></div><div class="seg" id="cropTarget"><button data-v="0" class="active">锁屏</button><button data-v="1">桌面</button></div><div class="row"><label for="zoom">缩放</label><span class="value" id="zoomV">100%</span></div><input type="range" id="zoom" min="100" max="250" value="100"><div class="row"><label for="px">水平位置</label></div><input type="range" id="px" min="0" max="100" value="50"><div class="row"><label for="py">垂直位置</label></div><input type="range" id="py" min="0" max="100" value="50"><div class="originals"><button data-original="0">下载锁屏原图</button><button data-original="1">下载桌面原图</button></div></div>
 <div class="section"><h2>展示画布</h2><div class="row"><label for="ratio">封面比例</label></div><select id="ratio"><option value="3,4">3:4 · 竖版图文</option><option value="1,1">1:1 · 方形</option><option value="4,5">4:5 · 社交媒体</option><option value="9,16">9:16 · 全屏</option><option value="16,9">16:9 · 横版</option></select><div class="row"><label>背景样式</label></div><div class="seg" id="bgMode"><button data-v="solid" class="active">纯色</button><button data-v="blur">壁纸虚化</button><button data-v="gradient">渐变</button></div><div class="colorrow"><input type="color" id="color" value="#c8cfc0" aria-label="背景颜色"><input type="text" id="hex" value="#C8CFC0" aria-label="十六进制背景颜色"><button id="extract">提取</button></div><div class="row" id="blurRow"><label for="blur">虚化强度</label><span id="blurV" class="value">28</span></div><input type="range" id="blur" min="5" max="70" value="28"><div class="row"><label for="size">样机大小</label><span class="value" id="sizeV">78%</span></div><input type="range" id="size" min="40" max="91" value="78"><div class="row"><label for="gap">双屏间距</label><span class="value" id="gapV">5%</span></div><input type="range" id="gap" min="1" max="12" value="5"><label class="check"><input type="checkbox" id="shadow" checked>柔和投影</label></div>
-<div class="section"><h2>样机界面</h2><div class="row"><label for="time">锁屏时间</label><label for="date">日期</label></div><div class="inline"><input type="text" id="time" maxlength="8" value="13:14"><input type="text" id="date" maxlength="30" value="12月27日 周日"></div><div id="phoneUIOptions"><div class="row"><label for="clockFont">锁屏时间字体</label></div><select id="clockFont"><option value="barlow" selected>修长轻盈 · Barlow Condensed</option><option value="dosis">圆润柔和 · Dosis</option><option value="classic">经典简约 · 系统字体</option></select><div class="row"><label for="clockSize">锁屏时间大小</label><span id="clockSizeV" class="value">105</span></div><input type="range" id="clockSize" min="55" max="130" value="105" step="1"><div class="row"><label for="clockGap">日期与时间间距</label><span id="clockGapV" class="value">25</span></div><input type="range" id="clockGap" min="4" max="75" value="25" step="1"><label class="check"><input id="dynamicIsland" type="checkbox" checked>显示灵动岛</label><div class="row"><label for="appMode">桌面图标样式</label></div><select id="appMode"><option value="placeholder" selected>半透明占位（原样式）</option><option value="color">彩色 App 图标</option></select><label class="check"><input id="homeWidget" type="checkbox" checked>显示桌面小组件</label></div><div class="row"><label for="clockColor">文字颜色</label><input type="color" id="clockColor" value="#ffffff" aria-label="时钟颜色"></div><label class="check"><input id="showUI" type="checkbox" checked>显示锁屏和桌面模拟界面</label><div class="row"><label for="watermark">水印（可选）</label></div><input type="text" id="watermark" maxlength="80" placeholder="你的账号名称"></div></aside>
+<div class="section"><h2>样机界面</h2><div class="row"><label for="time">锁屏时间</label><label for="date">日期</label></div><div class="inline"><input type="text" id="time" maxlength="8" value="13:14"><input type="text" id="date" maxlength="30" value="12月27日 周日"></div><div id="phoneUIOptions"><div class="row"><label for="clockFont">锁屏时间字体</label></div><select id="clockFont"><option value="barlow" selected>修长轻盈 · Barlow Condensed</option><option value="dosis">圆润柔和 · Dosis</option><option value="classic">经典简约 · 系统字体</option></select><div class="row"><label for="clockSize">锁屏时间大小</label><span id="clockSizeV" class="value">105</span></div><input type="range" id="clockSize" min="55" max="130" value="105" step="1"><div class="row"><label for="clockGap">日期与时间间距</label><span id="clockGapV" class="value">25</span></div><input type="range" id="clockGap" min="4" max="75" value="25" step="1"><label class="check"><input id="dynamicIsland" type="checkbox" checked>显示灵动岛</label><div class="row"><label for="appMode">桌面图标样式</label></div><select id="appMode"><option value="placeholder" selected>半透明占位（原样式）</option><option value="color">彩色 App 图标</option></select><div class="row"><label for="homeLayout">主屏幕布局</label></div><select id="homeLayout"><option value="widget" selected>小组件布局（原样式）</option><option value="simple">三排简洁布局</option><option value="grid">四排图标布局 · 搜索栏</option></select></div><div class="row"><label for="clockColor">文字颜色</label><input type="color" id="clockColor" value="#ffffff" aria-label="时钟颜色"></div><label class="check"><input id="showUI" type="checkbox" checked>显示锁屏和桌面模拟界面</label><div class="row"><label for="watermark">水印（可选）</label></div><input type="text" id="watermark" maxlength="80" placeholder="你的账号名称"></div></aside>
 <section class="workspace"><div class="toolbar"><h2>实时预览</h2><div class="seg" id="layoutMode"><button data-v="pair" class="active">双屏</button><button data-v="lock">锁屏</button><button data-v="home">桌面</button></div></div><div class="preview-bg"><canvas id="preview" aria-label="样机实时预览"></canvas></div><div class="output-head"><h2>导出展示图</h2><button id="zip" class="primary">下载全部 ZIP</button></div><div class="exports"><div class="export"><div class="thumb"><canvas id="thumbPair"></canvas></div><h3>双屏封面</h3><button data-export="pair">下载 JPG</button></div><div class="export"><div class="thumb"><canvas id="thumbLock"></canvas></div><h3>锁屏样机</h3><button data-export="lock">下载 JPG</button></div><div class="export"><div class="thumb"><canvas id="thumbHome"></canvas></div><h3>桌面样机</h3><button data-export="home">下载 JPG</button></div></div><div class="sub" id="dims"></div></section></div><footer>本地裁剪与合成 · 不上传图片 · 不需要安装软件</footer></main>
 <main id="promptPage" class="hidden" aria-labelledby="promptTitle">
 <div class="prompt-heading"><div><h1 id="promptTitle">AI 壁纸提示词</h1><p class="prompt-desc">选择视觉风格，填写想画的内容，生成可直接复制到 AI 绘图工具的提示词。</p></div></div>
@@ -293,7 +293,9 @@ const studioApps=[
   ['clock','时钟','#71849c','#293c59'],['maps','地图','#8ac8a8','#3c947f'],
   ['notes','备忘录','#edc46f','#da9e4c'],['files','文件','#70b2e8','#3e76b8'],
   ['health','健康','#ed8592','#cc526a'],['podcast','播客','#b39be3','#7557bc'],
-  ['settings','设置','#939eaa','#626c79'],['books','阅读','#c9a7e8','#936ebc']
+  ['settings','设置','#939eaa','#626c79'],['books','阅读','#c9a7e8','#936ebc'],
+  ['video','视频','#a2a6d9','#646cb0'],['tasks','提醒事项','#e5b9c4','#ac7690'],
+  ['store','商店','#9dccb2','#529d82'],['games','游戏','#edb396','#c97c77']
 ];
 const studioDock=[['chat','信息','#72c7a0','#319d89'],['browser','浏览器','#80b5eb','#4f7bc9'],['mail','邮件','#79c5df','#3d88c5'],['music','音乐','#e987a0','#ce577d']];
 function dateParts(){
@@ -334,6 +336,14 @@ function appIcon(ctx,app,x,y,size,label){
       ctx.beginPath();ctx.arc(32,32,13,0,Math.PI*2);ctx.stroke();for(let j=0;j<8;j++){const a=j*Math.PI/4;iconLine(ctx,[[32+Math.cos(a)*17,32+Math.sin(a)*17],[32+Math.cos(a)*22,32+Math.sin(a)*22]])}break;
     case 'books':
       ctx.beginPath();ctx.moveTo(32,17);ctx.quadraticCurveTo(22,10,13,15);ctx.lineTo(13,46);ctx.quadraticCurveTo(24,41,32,48);ctx.quadraticCurveTo(40,41,51,46);ctx.lineTo(51,15);ctx.quadraticCurveTo(42,10,32,17);ctx.stroke();iconLine(ctx,[[32,17],[32,47]]);break;
+    case 'video':
+      round(ctx,12,16,40,32,8);ctx.fill();ctx.fillStyle='#777db8';ctx.beginPath();ctx.moveTo(28,23);ctx.lineTo(42,32);ctx.lineTo(28,41);ctx.closePath();ctx.fill();break;
+    case 'tasks':
+      for(let row=0;row<3;row++){const yy=20+row*12;ctx.beginPath();ctx.arc(17,yy,3,0,Math.PI*2);ctx.stroke();iconLine(ctx,[[26,yy],[47,yy]])}break;
+    case 'store':
+      round(ctx,15,23,34,29,5);ctx.fill();ctx.beginPath();ctx.arc(32,23,9,Math.PI,0);ctx.stroke();ctx.strokeStyle='#629b80';iconLine(ctx,[[25,38],[39,38]]);break;
+    case 'games':
+      round(ctx,9,20,46,27,12);ctx.fill();ctx.strokeStyle='#b96f6b';iconLine(ctx,[[21,27],[21,39]]);iconLine(ctx,[[15,33],[27,33]]);ctx.fillStyle='#b96f6b';iconDot(ctx,42,29,3);iconDot(ctx,48,35,3);break;
     case 'chat':
       round(ctx,12,15,40,29,12);ctx.fill();ctx.beginPath();ctx.moveTo(22,40);ctx.lineTo(18,50);ctx.lineTo(33,42);ctx.closePath();ctx.fill();break;
     case 'browser':
@@ -398,11 +408,11 @@ function phoneUI(ctx,i,x,y,w,h){
     ctx.restore();
     shortcuts(ctx,H);
   }else{
-    const a=58,step=84,left=25,top=86,widget=$('homeWidget').checked,colored=$('appMode').value==='color';
+    const a=58,step=84,left=25,top=86,layout=$('homeLayout').value,widget=layout==='widget',grid=layout==='grid',colored=$('appMode').value==='color';
     ctx.fillStyle='rgba(255,255,255,.32)';
     if(widget){if(colored)calendarWidget(ctx,left,top,a+step);else{round(ctx,left,top,a+step,a+step,20);ctx.fill()}}
     let index=0;
-    for(let j=0;j<12;j++){
+    for(let j=0;j<(grid?16:12);j++){
       let col=j%4,row=Math.floor(j/4);
       if(widget&&col<2&&row<2)continue;
       const xx=left+col*step, yy=top+row*step;
@@ -411,6 +421,14 @@ function phoneUI(ctx,i,x,y,w,h){
     }
     ctx.fillStyle='rgba(245,245,245,.24)';
     round(ctx,13,H-94,334,72,25);ctx.fill();
+    if(grid){
+      ctx.save();
+      ctx.strokeStyle='rgba(255,255,255,.45)';ctx.lineWidth=1;ctx.stroke();
+      ctx.fillStyle='rgba(255,255,255,.20)';round(ctx,139,H-134,82,25,12.5);ctx.fill();
+      ctx.fillStyle=$('clockColor').value;ctx.strokeStyle=ctx.fillStyle;ctx.lineWidth=1.2;
+      ctx.beginPath();ctx.arc(160,H-121.5,4.2,0,Math.PI*2);ctx.stroke();iconLine(ctx,[[163,H-118.5],[167,H-115]]);
+      ctx.font='500 11px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';ctx.textAlign='left';ctx.textBaseline='middle';ctx.fillText('搜索',173,H-121.5);ctx.restore();
+    }
     ctx.fillStyle='rgba(255,255,255,.42)';
     for(let j=0;j<4;j++){if(colored)appIcon(ctx,studioDock[j],28+j*84,H-85,53,false);else{round(ctx,28+j*84,H-85,53,53,12);ctx.fill()}}
   }
@@ -428,7 +446,7 @@ function extract(){let c=cvs(50,50),x=c.getContext('2d');cropImage(x,source(0),0
 function syncCrop(){let c=state.crop[state.target];$('zoom').value=c.zoom;$('px').value=c.x;$('py').value=c.y}
 function seg(id,cb){$(id).querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{$(id).querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));cb(b.dataset.v);update()}))}
 seg('orientation',v=>state.orientation=v);seg('layoutMode',v=>state.mode=v);seg('bgMode',v=>state.bg=v);seg('cropTarget',v=>{state.target=Number(v);syncCrop()});for(let [id,k] of [['zoom','zoom'],['px','x'],['py','y']])$(id).addEventListener('input',()=>{state.crop[state.target][k]=Number($(id).value);update()});
-for(let id of ['device','ratio','blur','size','gap','shadow','showUI','time','date','clockFont','clockSize','clockGap','dynamicIsland','appMode','homeWidget','clockColor','watermark'])$(id).addEventListener('input',update);
+for(let id of ['device','ratio','blur','size','gap','shadow','showUI','time','date','clockFont','clockSize','clockGap','dynamicIsland','appMode','homeLayout','clockColor','watermark'])$(id).addEventListener('input',update);
 $('device').addEventListener('change',update);$('same').addEventListener('change',()=>{refreshUploads();update()});$('color').addEventListener('input',()=>{$('hex').value=$('color').value.toUpperCase();update()});$('hex').addEventListener('input',()=>{let s=$('hex').value.trim();if(/^#[0-9a-f]{6}$/i.test(s)){$('color').value=s;update()}});$('extract').onclick=extract;$('demo').onclick=()=>{state.images=[demoImage,demoImage];state.crop=[{zoom:100,x:50,y:50},{zoom:100,x:50,y:50}];$('same').checked=true;syncCrop();refreshUploads();extract();toast('已恢复示例壁纸')};
 function blob(c,type='image/jpeg'){return new Promise((resolve,reject)=>c.toBlob(b=>b?resolve(b):reject(Error('无法导出图片')),type,.95))}
 function save(b,name){let u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)}
