@@ -274,7 +274,7 @@ function battery(ctx,x,y){
   round(ctx,x+1.8,y+1.8,12.8,5.4,1.1);ctx.fill();ctx.restore()
 }
 function statusBar(ctx,i){
-  ctx.save();ctx.fillStyle=$('clockColor').value;ctx.font='500 12px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
+  ctx.save();ctx.translate(0,8);ctx.fillStyle=$('clockColor').value;ctx.font='500 12px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
   ctx.textBaseline='middle';ctx.textAlign='left';
   if(i===0){const carrier='中国联通';ctx.fillText(carrier,19,22);cellular(ctx,19+ctx.measureText(carrier).width+7,27)}
   else{ctx.fillText($('time').value,19,22,100);cellular(ctx,273,27)}
