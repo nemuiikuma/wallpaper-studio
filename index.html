@@ -212,7 +212,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div class="row"><label for="device">壁纸尺寸</label></div><select id="device"><option data-type="phone" value="1080,2400" selected>手机 · 1080 × 2400</option><option data-type="tablet" value="2048,2732">平板 · 2048 × 2732</option><option data-type="computer" value="3840,2160">电脑 · 3840 × 2160</option></select>
 <div id="orientationArea" class="hidden"><div class="row"><label for="orientation">屏幕方向</label></div><div class="seg" id="orientation"><button data-v="portrait" class="active">竖屏</button><button data-v="landscape">横屏</button></div></div><p class="sub">使用三类通用壁纸尺寸，实际设备可能自动缩放或裁切。</p><div class="row"><label>裁剪调整</label></div><div class="seg" id="cropTarget"><button data-v="0" class="active">锁屏</button><button data-v="1">桌面</button></div><div class="row"><label for="zoom">缩放</label><span class="value" id="zoomV">100%</span></div><input type="range" id="zoom" min="100" max="250" value="100"><div class="row"><label for="px">水平位置</label></div><input type="range" id="px" min="0" max="100" value="50"><div class="row"><label for="py">垂直位置</label></div><input type="range" id="py" min="0" max="100" value="50"><div class="originals"><button data-original="0">下载锁屏原图</button><button data-original="1">下载桌面原图</button></div></div>
 <div class="section"><h2>展示画布</h2><div class="row"><label for="ratio">封面比例</label></div><select id="ratio"><option value="3,4">3:4 · 竖版图文</option><option value="1,1">1:1 · 方形</option><option value="4,5">4:5 · 社交媒体</option><option value="9,16">9:16 · 全屏</option><option value="16,9">16:9 · 横版</option></select><div class="row"><label>背景样式</label></div><div class="seg" id="bgMode"><button data-v="solid" class="active">纯色</button><button data-v="blur">壁纸虚化</button><button data-v="gradient">渐变</button></div><div class="colorrow"><input type="color" id="color" value="#c8cfc0" aria-label="背景颜色"><input type="text" id="hex" value="#C8CFC0" aria-label="十六进制背景颜色"><button id="extract">提取</button></div><div class="row" id="blurRow"><label for="blur">虚化强度</label><span id="blurV" class="value">28</span></div><input type="range" id="blur" min="5" max="70" value="28"><div class="row"><label for="size">样机大小</label><span class="value" id="sizeV">78%</span></div><input type="range" id="size" min="40" max="91" value="78"><div class="row"><label for="gap">双屏间距</label><span class="value" id="gapV">5%</span></div><input type="range" id="gap" min="1" max="12" value="5"><label class="check"><input type="checkbox" id="shadow" checked>柔和投影</label></div>
-<div class="section"><h2>样机界面</h2><div class="row"><label for="time">锁屏时间</label><label for="date">日期</label></div><div class="inline"><input type="text" id="time" maxlength="8" value="13:14"><input type="text" id="date" maxlength="30" value="12月27日 周日"></div><div id="phoneUIOptions"><div class="row"><label for="clockFont">锁屏时间字体</label></div><select id="clockFont"><option value="barlow" selected>修长轻盈 · Barlow Condensed</option><option value="dosis">圆润柔和 · Dosis</option><option value="classic">经典简约 · 系统字体</option></select><div class="row"><label for="clockSize">锁屏时间大小</label><span id="clockSizeV" class="value">105</span></div><input type="range" id="clockSize" min="55" max="130" value="105" step="1"><div class="row"><label for="clockGap">日期与时间间距</label><span id="clockGapV" class="value">25</span></div><input type="range" id="clockGap" min="4" max="75" value="25" step="1"><label class="check"><input id="dynamicIsland" type="checkbox" checked>显示灵动岛</label><div class="row"><label for="appMode">桌面图标样式</label></div><select id="appMode"><option value="placeholder" selected>半透明占位（原样式）</option><option value="color">彩色 App 图标</option></select><div class="row"><label for="homeLayout">主屏幕布局</label></div><select id="homeLayout"><option value="widget" selected>小组件布局（原样式）</option><option value="simple">三排简洁布局</option><option value="grid">四排图标布局 · 搜索栏</option></select></div><div class="row"><label for="clockColor">文字颜色</label><input type="color" id="clockColor" value="#ffffff" aria-label="时钟颜色"></div><label class="check"><input id="showUI" type="checkbox" checked>显示锁屏和桌面模拟界面</label><div class="row"><label for="watermark">水印（可选）</label></div><input type="text" id="watermark" maxlength="80" placeholder="你的账号名称"></div></aside>
+<div class="section"><h2>样机界面</h2><div class="row"><label for="time">锁屏时间</label><label for="date">日期</label></div><div class="inline"><input type="text" id="time" maxlength="8" value="13:14"><input type="text" id="date" maxlength="30" value="12月27日 周日"></div><div id="phoneUIOptions"><div class="row"><label for="lockLayout">锁屏布局</label></div><select id="lockLayout"><option value="classic" selected>经典日期与时钟（原样式）</option><option value="widgets">信息组件锁屏</option></select><div class="row"><label for="clockFont">锁屏时间字体</label></div><select id="clockFont"><option value="barlow" selected>修长轻盈 · Barlow Condensed</option><option value="dosis">圆润柔和 · Dosis</option><option value="classic">经典简约 · 系统字体</option><option value="bold">醒目粗体 · 系统字体</option></select><div class="row"><label for="clockSize">锁屏时间大小</label><span id="clockSizeV" class="value">105</span></div><input type="range" id="clockSize" min="55" max="130" value="105" step="1"><div class="row"><label for="clockGap">日期与时间间距</label><span id="clockGapV" class="value">25</span></div><input type="range" id="clockGap" min="4" max="75" value="25" step="1"><div id="lockWidgetOptions" class="hidden"><div class="row"><label for="widgetWeather">天气示例</label><label for="widgetBattery">电量 (%)</label><label for="widgetAlarm">闹钟</label></div><div class="inline"><input id="widgetWeather" type="text" maxlength="12" value="24° 晴"><input id="widgetBattery" type="number" min="0" max="100" value="75"><input id="widgetAlarm" type="text" maxlength="8" value="08:30"></div></div><label class="check"><input id="dynamicIsland" type="checkbox" checked>显示灵动岛</label><div class="row"><label for="appMode">桌面图标样式</label></div><select id="appMode"><option value="placeholder" selected>半透明占位（原样式）</option><option value="color">彩色 App 图标</option><option value="custom">自定义上传图标</option></select><div id="customIconOptions" class="hidden"><div class="row"><label for="customIconKey">替换指定 App</label><span id="customIconCount" class="value">0 个</span></div><select id="customIconKey"></select><div class="inline" style="margin-top:8px"><label class="upload" style="height:48px;flex:2"><span>上传有权使用的图标</span><input type="file" id="customIconFile" aria-label="上传自定义 App 图标" accept="image/png,image/jpeg,image/webp"></label><button id="removeCustomIcon" type="button" style="flex:1">恢复</button></div><p class="sub">未上传的图标将使用内置样式；图标仅在本机处理。</p></div><div class="row"><label for="homeLayout">主屏幕布局</label></div><select id="homeLayout"><option value="widget" selected>小组件布局（原样式）</option><option value="simple">三排简洁布局</option><option value="grid">四排图标布局 · 搜索栏</option></select></div><div class="row"><label for="clockColor">文字颜色</label><input type="color" id="clockColor" value="#ffffff" aria-label="时钟颜色"></div><label class="check"><input id="showUI" type="checkbox" checked>显示锁屏和桌面模拟界面</label><div class="row"><label for="watermark">水印（可选）</label></div><input type="text" id="watermark" maxlength="80" placeholder="你的账号名称"></div></aside>
 <section class="workspace"><div class="toolbar"><h2>实时预览</h2><div class="seg" id="layoutMode"><button data-v="pair" class="active">双屏</button><button data-v="lock">锁屏</button><button data-v="home">桌面</button></div></div><div class="preview-bg"><canvas id="preview" aria-label="样机实时预览"></canvas></div><div class="output-head"><h2>导出展示图</h2><button id="zip" class="primary">下载全部 ZIP</button></div><div class="exports"><div class="export"><div class="thumb"><canvas id="thumbPair"></canvas></div><h3>双屏封面</h3><button data-export="pair">下载 JPG</button></div><div class="export"><div class="thumb"><canvas id="thumbLock"></canvas></div><h3>锁屏样机</h3><button data-export="lock">下载 JPG</button></div><div class="export"><div class="thumb"><canvas id="thumbHome"></canvas></div><h3>桌面样机</h3><button data-export="home">下载 JPG</button></div></div><div class="sub" id="dims"></div></section></div><footer>本地裁剪与合成 · 不上传图片 · 不需要安装软件</footer></main>
 <main id="promptPage" class="hidden" aria-labelledby="promptTitle">
 <div class="prompt-heading"><div><h1 id="promptTitle">AI 壁纸提示词</h1><p class="prompt-desc">选择视觉风格，填写想画的内容，生成可直接复制到 AI 绘图工具的提示词。</p></div></div>
@@ -298,6 +298,7 @@ const studioApps=[
   ['store','商店','#9dccb2','#529d82'],['games','游戏','#edb396','#c97c77']
 ];
 const studioDock=[['chat','信息','#72c7a0','#319d89'],['browser','浏览器','#80b5eb','#4f7bc9'],['mail','邮件','#79c5df','#3d88c5'],['music','音乐','#e987a0','#ce577d']];
+const customIcons=Object.create(null);
 function dateParts(){
   const raw=$('date').value, m=raw.match(/(\d{1,2})月(\d{1,2})日/),day=raw.match(/(?:周|星期)[一二三四五六日天]/);
   return {month:m?m[1]+'月':'',day:m?m[2]:'—',weekday:day?day[0]:'',raw};
@@ -307,6 +308,9 @@ function iconDot(ctx,x,y,r){ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill(
 function appIcon(ctx,app,x,y,size,label){
   const [key,name,c1,c2]=app;
   ctx.save();ctx.translate(x,y);ctx.scale(size/64,size/64);
+  if($('appMode').value==='custom'&&customIcons[key]){
+    ctx.save();round(ctx,0,0,64,64,14);ctx.clip();cropImage(ctx,customIcons[key],0,0,64,64);ctx.restore();
+  }else{
   const g=ctx.createLinearGradient(0,0,64,64);g.addColorStop(0,c1);g.addColorStop(1,c2);
   ctx.fillStyle=g;round(ctx,0,0,64,64,14);ctx.fill();
   ctx.fillStyle='rgba(255,255,255,.95)';ctx.strokeStyle='rgba(255,255,255,.95)';ctx.lineWidth=3.2;ctx.lineCap='round';ctx.lineJoin='round';
@@ -353,6 +357,7 @@ function appIcon(ctx,app,x,y,size,label){
     case 'music':
       iconLine(ctx,[[26,44],[26,19],[45,15],[45,39]]);iconLine(ctx,[[26,24],[45,20]]);iconDot(ctx,20,45,6);iconDot(ctx,39,40,6);break;
   }
+  }
   ctx.restore();
   if(label){
     ctx.save();ctx.fillStyle=$('clockColor').value;ctx.font='500 10px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.shadowColor='rgba(0,0,0,.4)';ctx.shadowBlur=2;ctx.fillText(name,x+size/2,y+size+9,76);ctx.restore();
@@ -384,31 +389,56 @@ function shortcuts(ctx,H){
     }
   }
 }
+// Compact information modules; the values are editable mockup labels, not live data.
+function lockInfoWidgets(ctx,y){
+  ctx.save();ctx.translate(0,y);const color=$('clockColor').value;
+  const batteryValue=Math.max(0,Math.min(100,Number($('widgetBattery').value)||0));
+  ctx.fillStyle=color;ctx.strokeStyle=color;ctx.textAlign='center';ctx.textBaseline='middle';
+  // Weather: simple sun mark and editable example text.
+  ctx.lineWidth=1.6;ctx.beginPath();ctx.arc(68,23,8,0,Math.PI*2);ctx.stroke();
+  for(let k=0;k<8;k++){let t=k*Math.PI/4;iconLine(ctx,[[68+Math.cos(t)*11,23+Math.sin(t)*11],[68+Math.cos(t)*14,23+Math.sin(t)*14]])}
+  ctx.font='600 17px sans-serif';ctx.fillText($('widgetWeather').value,68,49,100);
+  ctx.font='500 10px sans-serif';ctx.fillText('天气',68,66);
+  // Battery percentage gauge.
+  ctx.globalAlpha=.25;ctx.lineWidth=3.5;ctx.beginPath();ctx.arc(180,31,23,0,Math.PI*2);ctx.stroke();
+  ctx.globalAlpha=1;ctx.beginPath();ctx.arc(180,31,23,-Math.PI/2,-Math.PI/2+2*Math.PI*batteryValue/100);ctx.stroke();
+  ctx.font='600 17px sans-serif';ctx.fillText(String(batteryValue),180,31,39);
+  ctx.font='500 10px sans-serif';ctx.fillText('电量 %',180,66);
+  // Alarm: bell pictogram, time and label.
+  ctx.lineWidth=1.7;ctx.beginPath();ctx.arc(292,23,11,Math.PI,0);ctx.lineTo(306,32);ctx.lineTo(278,32);ctx.closePath();ctx.stroke();
+  ctx.beginPath();ctx.arc(292,33,3,0,Math.PI);ctx.stroke();
+  ctx.font='600 17px sans-serif';ctx.fillText($('widgetAlarm').value,292,49,100);
+  ctx.font='500 10px sans-serif';ctx.fillText('闹钟',292,66);ctx.restore();
+}
 function phoneUI(ctx,i,x,y,w,h){
   ctx.save();ctx.translate(x,y);const scale=w/360;ctx.scale(scale,scale);const H=h/scale;
   const color=$('clockColor').value;ctx.fillStyle=color;statusBar(ctx,i);if($('dynamicIsland').checked)drawIsland(ctx);
   if(i===0){
     ctx.textAlign='center';ctx.textBaseline='middle';
     ctx.font='500 17px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
-    ctx.fillText($('date').value,180,92,318);
+    const rich=$('lockLayout').value==='widgets';
+    ctx.fillText($('date').value,180,rich?84:92,318);
     const size=Number($('clockSize').value), style=$('clockFont').value;
     const clockFonts={
       barlow:{family:'"Studio Barlow", sans-serif',weight:300,scale:1.20,width:1.18},
       dosis:{family:'"Studio Dosis", sans-serif',weight:400,scale:1.08},
-      classic:{family:'-apple-system, BlinkMacSystemFont, system-ui, sans-serif',weight:300,scale:1}
+      classic:{family:'-apple-system, BlinkMacSystemFont, system-ui, sans-serif',weight:300,scale:1},
+      bold:{family:'-apple-system, BlinkMacSystemFont, system-ui, sans-serif',weight:700,scale:1}
     };
     const f=clockFonts[style]||clockFonts.barlow, time=$('time').value;
-    ctx.font=f.weight+' '+size*f.scale+'px '+f.family;
+    ctx.font=f.weight+' '+size*f.scale*(rich?.88:1)+'px '+f.family;
     ctx.textBaseline='alphabetic';
     const metrics=ctx.measureText(time);
     // Align the visible top of each font rather than letting its metrics change the date gap.
     const xScale=f.width||1;
     ctx.save();ctx.translate(180,0);ctx.scale(xScale,1);
-    ctx.fillText(time,0,100+Number($('clockGap').value)+(metrics.actualBoundingBoxAscent||size*.72),320/xScale);
+    const clockTop=(rich?92:100)+Number($('clockGap').value),ascent=metrics.actualBoundingBoxAscent||size*.72;
+    ctx.fillText(time,0,clockTop+ascent,320/xScale);
     ctx.restore();
+    if(rich)lockInfoWidgets(ctx,clockTop+ascent+(metrics.actualBoundingBoxDescent||0)+20);
     shortcuts(ctx,H);
   }else{
-    const a=58,step=84,left=25,top=86,layout=$('homeLayout').value,widget=layout==='widget',grid=layout==='grid',colored=$('appMode').value==='color';
+    const a=58,step=84,left=25,top=86,layout=$('homeLayout').value,widget=layout==='widget',grid=layout==='grid',colored=$('appMode').value!=='placeholder';
     ctx.fillStyle='rgba(255,255,255,.32)';
     if(widget){if(colored)calendarWidget(ctx,left,top,a+step);else{round(ctx,left,top,a+step,a+step,20);ctx.fill()}}
     let index=0;
@@ -437,7 +467,7 @@ function phoneUI(ctx,i,x,y,w,h){
 function drawPhone(ctx,i,x,y,w,h){let kind=deviceKind(),r=Math.min(w,h)*(kind==='phone'?.095:kind==='tablet'?.048:.025);ctx.save();if($('shadow').checked){ctx.shadowColor='#00000042';ctx.shadowBlur=w*.08;ctx.shadowOffsetY=w*.035}ctx.fillStyle='#000';round(ctx,x,y,w,h,r);ctx.fill();ctx.restore();ctx.save();round(ctx,x,y,w,h,r);ctx.clip();clippedCrop(ctx,i,x,y,w,h);ui(ctx,i,x,y,w,h);ctx.restore();ctx.strokeStyle='#ffffff60';ctx.lineWidth=Math.max(1,w*.002);round(ctx,x,y,w,h,r);ctx.stroke()}
 function render(canvas,mode,n){let [W,H]=outSize(n);canvas.width=W;canvas.height=H;let ctx=canvas.getContext('2d'),color=$('color').value;ctx.fillStyle=color;ctx.fillRect(0,0,W,H);if(state.bg==='blur'){let pad=Math.max(W,H)*.25;ctx.save();ctx.filter='blur('+Math.round(Number($('blur').value)*n/800)+'px)';cropImage(ctx,source(0),-pad,-pad,W+pad*2,H+pad*2);ctx.restore();ctx.fillStyle='#00000013';ctx.fillRect(0,0,W,H)}else if(state.bg==='gradient'){let g=ctx.createLinearGradient(0,0,W,H);g.addColorStop(0,color);g.addColorStop(1,'#202e27');ctx.fillStyle=g;ctx.fillRect(0,0,W,H)}
 let [dw,dh]=dimensions(),ar=dw/dh,count=mode==='pair'?2:1,stack=count===2&&ar>1&&W/H<1.2,gap=(stack?H:W)*Number($('gap').value)/100,scale=Number($('size').value)/100;let ph=stack?Math.min((H*scale-gap)/2,W*.88/ar):Math.min(H*scale,(W*.92-(count-1)*gap)/(ar*count)),pw=ph*ar;let start=stack?(W-pw)/2:(W-(pw*count+gap*(count-1)))/2,y=stack?(H-(ph*count+gap*(count-1)))/2:(H-ph)/2;for(let j=0;j<count;j++)drawPhone(ctx,mode==='pair'?j:mode==='home'?1:0,start+(stack?0:j*(pw+gap)),y+(stack?j*(ph+gap):0),pw,ph);let wm=$('watermark').value.trim();if(wm){ctx.fillStyle='#ffffffdc';ctx.font='500 '+Math.max(12,W*.024)+'px sans-serif';ctx.textAlign='center';ctx.shadowColor='#0009';ctx.shadowBlur=3;ctx.fillText(wm,W/2,H-H*.035,W*.9);ctx.shadowBlur=0}}
-let frame=0;function update(){cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{let c=state.crop[state.target];$('zoomV').textContent=c.zoom+'%';$('sizeV').textContent=$('size').value+'%';$('gapV').textContent=$('gap').value+'%';$('blurV').textContent=$('blur').value;$('clockSizeV').textContent=$('clockSize').value;$('clockGapV').textContent=$('clockGap').value;$('phoneUIOptions').classList.toggle('hidden',deviceKind()!=='phone');render($('preview'),state.mode,1000);render($('thumbPair'),'pair',260);render($('thumbLock'),'lock',260);render($('thumbHome'),'home',260);$('dims').textContent='展示图 '+outSize(2400).join(' × ')+' px · 壁纸 '+dimensions().join(' × ')+' px · 高清导出';$('orientationArea').classList.toggle('hidden',deviceKind()!=='tablet');$('blurRow').classList.toggle('hidden',state.bg!=='blur');$('blur').classList.toggle('hidden',state.bg!=='blur')})}
+let frame=0;function update(){cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{let c=state.crop[state.target];$('zoomV').textContent=c.zoom+'%';$('sizeV').textContent=$('size').value+'%';$('gapV').textContent=$('gap').value+'%';$('blurV').textContent=$('blur').value;$('clockSizeV').textContent=$('clockSize').value;$('clockGapV').textContent=$('clockGap').value;$('phoneUIOptions').classList.toggle('hidden',deviceKind()!=='phone');$('lockWidgetOptions').classList.toggle('hidden',$('lockLayout').value!=='widgets');$('customIconOptions').classList.toggle('hidden',$('appMode').value!=='custom');$('customIconCount').textContent=Object.keys(customIcons).length+' 个';render($('preview'),state.mode,1000);render($('thumbPair'),'pair',260);render($('thumbLock'),'lock',260);render($('thumbHome'),'home',260);$('dims').textContent='展示图 '+outSize(2400).join(' × ')+' px · 壁纸 '+dimensions().join(' × ')+' px · 高清导出';$('orientationArea').classList.toggle('hidden',deviceKind()!=='tablet');$('blurRow').classList.toggle('hidden',state.bg!=='blur');$('blur').classList.toggle('hidden',state.bg!=='blur')})}
 function toast(t){$('toast').textContent=t;$('toast').style.display='block';clearTimeout(window.toastT);window.toastT=setTimeout(()=>$('toast').style.display='none',2400)}
 async function loadFile(file,i){if(!file)return;try{let im=new Image(),url=URL.createObjectURL(file);try{im.src=url;await im.decode()}catch(e){URL.revokeObjectURL(url);throw e}let old=state.images[i];if(old&&old!==demoImage&&old.src)URL.revokeObjectURL(old.src);state.images[i]=im;state.crop[i]={zoom:100,x:50,y:50};if(i===1)$('same').checked=false;else if($('same').checked)state.crop[1]={zoom:100,x:50,y:50};syncCrop();refreshUploads();extract();update()}catch(e){toast('无法读取该图片，请尝试 JPG、PNG 或 WebP。')}}
 function refreshUploads(){for(let i=0;i<2;i++){let el=$('drop'+i),im=el.querySelector('img');if(!im){im=document.createElement('img');el.prepend(im)}let src=source(i);im.src=src===demoImage?demoImage.toDataURL():src.src;el.classList.add('loaded');el.querySelector('span').textContent=i===0?'更换锁屏':$('same').checked?'与锁屏相同':'更换桌面'}}
@@ -446,7 +476,18 @@ function extract(){let c=cvs(50,50),x=c.getContext('2d');cropImage(x,source(0),0
 function syncCrop(){let c=state.crop[state.target];$('zoom').value=c.zoom;$('px').value=c.x;$('py').value=c.y}
 function seg(id,cb){$(id).querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{$(id).querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));cb(b.dataset.v);update()}))}
 seg('orientation',v=>state.orientation=v);seg('layoutMode',v=>state.mode=v);seg('bgMode',v=>state.bg=v);seg('cropTarget',v=>{state.target=Number(v);syncCrop()});for(let [id,k] of [['zoom','zoom'],['px','x'],['py','y']])$(id).addEventListener('input',()=>{state.crop[state.target][k]=Number($(id).value);update()});
-for(let id of ['device','ratio','blur','size','gap','shadow','showUI','time','date','clockFont','clockSize','clockGap','dynamicIsland','appMode','homeLayout','clockColor','watermark'])$(id).addEventListener('input',update);
+for(let id of ['device','ratio','blur','size','gap','shadow','showUI','time','date','lockLayout','clockFont','clockSize','clockGap','widgetWeather','widgetBattery','widgetAlarm','dynamicIsland','appMode','homeLayout','clockColor','watermark'])$(id).addEventListener('input',update);
+// Choose a bold default for the new layout while keeping each layout's font selection.
+let lockFontsByLayout={classic:'barlow',widgets:'bold'},lastLockLayout='classic';
+$('lockLayout').addEventListener('change',()=>{lockFontsByLayout[lastLockLayout]=$('clockFont').value;lastLockLayout=$('lockLayout').value;$('clockFont').value=lockFontsByLayout[lastLockLayout];update()});
+for(const app of [...studioApps,...studioDock]){const op=document.createElement('option');op.value=app[0];op.textContent=app[1];$('customIconKey').append(op)}
+$('customIconFile').addEventListener('change',async e=>{
+  const file=e.target.files[0],key=$('customIconKey').value;if(!file)return;
+  if(!['image/png','image/jpeg','image/webp'].includes(file.type)){toast('请选择 PNG、JPG 或 WebP 图标');e.target.value='';return}
+  const url=URL.createObjectURL(file);
+  try{const im=new Image();im.src=url;await im.decode();const old=customIcons[key];if(old)URL.revokeObjectURL(old.src);customIcons[key]=im;update();toast('已替换图标')}catch(err){URL.revokeObjectURL(url);toast('无法读取图标')}finally{e.target.value=''}
+});
+$('removeCustomIcon').addEventListener('click',()=>{const key=$('customIconKey').value,im=customIcons[key];if(im){URL.revokeObjectURL(im.src);delete customIcons[key];update();toast('已恢复内置图标')}});
 $('device').addEventListener('change',update);$('same').addEventListener('change',()=>{refreshUploads();update()});$('color').addEventListener('input',()=>{$('hex').value=$('color').value.toUpperCase();update()});$('hex').addEventListener('input',()=>{let s=$('hex').value.trim();if(/^#[0-9a-f]{6}$/i.test(s)){$('color').value=s;update()}});$('extract').onclick=extract;$('demo').onclick=()=>{state.images=[demoImage,demoImage];state.crop=[{zoom:100,x:50,y:50},{zoom:100,x:50,y:50}];$('same').checked=true;syncCrop();refreshUploads();extract();toast('已恢复示例壁纸')};
 function blob(c,type='image/jpeg'){return new Promise((resolve,reject)=>c.toBlob(b=>b?resolve(b):reject(Error('无法导出图片')),type,.95))}
 function save(b,name){let u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)}
